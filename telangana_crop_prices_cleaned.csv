@@ -1,0 +1,38 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_x0020_Price,Max_x0020_Price,Modal_x0020_Price
+Telangana,Asifabad,Kagaznagar APMC,Cotton,Cotton (Unginned),Grade Range-3,21-12-2026,9000.0,9000.0,9000.0
+Telangana,Jangaon,Jangaon APMC,Maize,Local,Local,21-12-2026,2755.0,2755.0,2755.0
+Telangana,Karimnagar,Choppadandi APMC,Maize,Hybrid,Non-FAQ,21-12-2026,2022.0,2918.0,2918.0
+Telangana,Bhadradri Kothagudem,Burgampadu APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,8700.0,8700.0,8700.0
+Telangana,Nirmal,Kuber APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,8900.0,9175.0,9100.0
+Telangana,Warangal,Warangal APMC,Maize,Local,FAQ,21-12-2026,2700.0,2970.0,2835.0
+Telangana,Mancherial,Chennur APMC,Cotton,Bramha,FAQ,21-12-2026,9000.0,9100.0,9050.0
+Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,Cotton,170-CO2 (Unginned),FAQ,21-12-2026,9000.0,9100.0,9050.0
+Telangana,Nirmal,Bhainsa APMC,Maize,Hybrid,FAQ,21-12-2026,2444.0,2444.0,2444.0
+Telangana,Nizamabad,Nizamabad APMC,Maize,Hybrid,Local,21-12-2026,2619.0,2619.0,2619.0
+Telangana,Karimnagar,Jammikunta APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,8850.0,9350.0,9250.0
+Telangana,Jagtial,Jagtial APMC,Maize,Hybrid/Local,FAQ,21-12-2026,2688.0,2913.0,2905.0
+Telangana,Mancherial,Bellampally APMC,Cotton,Cotton (Unginned),Non-FAQ,21-12-2026,9000.0,9200.0,9100.0
+Telangana,Ranga Reddy,Shadnagar APMC,Maize,Local,Local,21-12-2026,2959.0,3013.0,3013.0
+Telangana,Sangareddy,Zaheerabad APMC,Maize,Local,Local,21-12-2026,2650.0,2914.0,2914.0
+Telangana,Bhadradri Kothagudem,Dammapet APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,9000.0,9000.0,9000.0
+Telangana,Karimnagar,Karimnagar APMC,Cotton,Cotton (Unginned),Non-FAQ,21-12-2026,8555.0,9051.0,8775.0
+Telangana,Warangal,Narsampet APMC,Cotton,Cotton (Unginned),Local,21-12-2026,6001.0,8901.0,8200.0
+Telangana,Mancherial,Luxettipet APMC,Cotton,Bramha,FAQ,21-12-2026,9000.0,9000.0,9000.0
+Telangana,Siddipet,Siddipet APMC,Maize,Other,FAQ,21-12-2026,2821.0,2902.0,2855.0
+Telangana,Adilabad,Adilabad APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,8446.0,9220.0,9220.0
+Telangana,Jogulamba Gadwal,Alampur APMC,Maize,Local,Local,21-12-2026,2000.0,2400.0,2200.0
+Telangana,Warangal,Warangal APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,6200.0,9100.0,9000.0
+Telangana,Khammam,Khammam APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,8100.0,9250.0,9000.0
+Telangana,Bhadradri Kothagudem,Yellandu APMC,Maize,Local,Local,21-12-2026,2300.0,2500.0,2400.0
+Telangana,Rajanna Siricilla,Vemulawada APMC,Cotton,Cotton (Unginned),Grade Range-1,21-12-2026,8267.0,9000.0,8500.0
+Telangana,Siddipet,Bejjenki APMC,Cotton,Bunny,FAQ,21-12-2026,8850.0,8850.0,8850.0
+Telangana,Mancherial,Mancherial APMC,Cotton,Cotton (Unginned),Non-FAQ,21-12-2026,9060.0,9060.0,9060.0
+Telangana,Asifabad,Asifabad APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,9000.0,9000.0,9000.0
+Telangana,Khammam,Enkoor APMC,Cotton,Bunny,FAQ,21-12-2026,8600.0,8800.0,8700.0
+Telangana,Rajanna Siricilla,Rudrangi APMC,Cotton,Cotton (Unginned),Grade Range-1,21-12-2026,8267.0,9000.0,8500.0
+Telangana,Peddapalli,Peddapalli APMC,Cotton,Other,Local,21-12-2026,8680.0,9231.0,8931.0
+Telangana,Nirmal,Bhainsa APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,9000.0,9375.0,9250.0
+Telangana,Bhupalapally,Bhupalapally APMC,Cotton,Bunny,Grade Range-1,21-12-2026,9000.0,9000.0,9000.0
+Telangana,Peddapalli,Dharmaram APMC,Cotton,Cotton (Unginned),Non-FAQ,21-12-2026,9000.0,9000.0,9000.0
+Telangana,Mahbubnagar,Mahbubnagar APMC,Maize,Local,Local,21-12-2026,2660.0,2660.0,2660.0
+Telangana,Warangal,Nekkonda APMC,Cotton,Cotton (Unginned),FAQ,21-12-2026,9200.0,9200.0,9200.0
